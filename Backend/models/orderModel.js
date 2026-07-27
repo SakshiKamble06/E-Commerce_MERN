@@ -175,6 +175,16 @@ const orderSchema = new mongoose.Schema(
     deliveredAt: Date,
 
     cancelledAt: Date,
+
+    stripeSessionId: {
+      type: String,
+      default: null,
+    },
+
+    stripePaymentIntentId: {
+      type: String,
+      default: null,
+    },
   },
   {
     timestamps: true,

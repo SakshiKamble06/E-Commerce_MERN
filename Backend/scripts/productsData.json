@@ -1,0 +1,1129 @@
+[
+  {
+    "title": "Argan Hair Oil",
+    "images": [
+      "product_1.png"
+    ],
+    "price": {
+      "50ml": 300,
+      "100ml": 500,
+      "200ml": 800
+    },
+    "description": "Nourish your hair with our Argan Hair Oil, rich in vitamins for shiny and healthy locks. This lightweight formula absorbs quickly without leaving a greasy residue.",
+    "category": "Hair Care",
+    "type": "Oil",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Coconut Body Oil",
+    "images": [
+      "product_27.png",
+      "product_28.png",
+      "product_24.png",
+      "product_25.png"
+    ],
+    "price": {
+      "100ml": 400,
+      "200ml": 700,
+      "400ml": 1000
+    },
+    "description": "Hydrate your skin with our Coconut Body Oil, providing deep moisture and a tropical scent. It helps improve skin elasticity and leaves you feeling soft all day.",
+    "category": "Body Care",
+    "type": "Oil",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Jojoba Face Oil",
+    "images": [
+      "product_3.png"
+    ],
+    "price": {
+      "30ml": 500,
+      "50ml": 800,
+      "100ml": 1200
+    },
+    "description": "Balance your skin with our Jojoba Face Oil, ideal for all skin types with natural mimicking properties. It regulates sebum production while providing essential hydration.",
+    "category": "Face Care",
+    "type": "Oil",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Tea Tree Hair Oil",
+    "images": [
+      "product_4.png"
+    ],
+    "price": {
+      "50ml": 360,
+      "100ml": 600,
+      "200ml": 900
+    },
+    "description": "Purify your scalp with our Tea Tree Hair Oil, helping to reduce dandruff and promote growth. Its antimicrobial properties keep your scalp healthy and clean.",
+    "category": "Hair Care",
+    "type": "Oil",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Almond Body Oil",
+    "images": [
+      "product_5.png"
+    ],
+    "price": {
+      "100ml": 440,
+      "200ml": 760,
+      "400ml": 1100
+    },
+    "description": "Soften your skin with our Almond Body Oil, enriched with vitamin E for nourishment. This gentle formula is perfect for sensitive skin and improves skin texture.",
+    "category": "Body Care",
+    "type": "Oil",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Rosehip Face Oil",
+    "images": [
+      "product_6.png"
+    ],
+    "price": {
+      "30ml": 560,
+      "50ml": 900,
+      "100ml": 1300
+    },
+    "description": "Rejuvenate your complexion with our Rosehip Face Oil, packed with antioxidants for glowing skin. It helps reduce the appearance of fine lines and scars.",
+    "category": "Face Care",
+    "type": "Oil",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Castor Hair Oil",
+    "images": [
+      "product_7.png"
+    ],
+    "price": {
+      "50ml": 240,
+      "100ml": 400,
+      "200ml": 700
+    },
+    "description": "Strengthen your hair with our Castor Hair Oil, known for promoting thickness and shine. This rich formula helps prevent split ends and breakage.",
+    "category": "Hair Care",
+    "type": "Oil",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Lavender Body Oil",
+    "images": [
+      "product_8.png"
+    ],
+    "price": {
+      "100ml": 500,
+      "200ml": 800,
+      "400ml": 1200
+    },
+    "description": "Relax your body with our Lavender Body Oil, offering calming aromatherapy benefits. Perfect for evening use to promote restful sleep and relaxation.",
+    "category": "Body Care",
+    "type": "Oil",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Vitamin C Face Oil",
+    "images": [
+      "product_9.png"
+    ],
+    "price": {
+      "30ml": 600,
+      "50ml": 1000,
+      "100ml": 1500
+    },
+    "description": "Brighten your skin with our Vitamin C Face Oil, helping to reduce dark spots and even tone. This antioxidant-rich formula protects against environmental damage.",
+    "category": "Face Care",
+    "type": "Oil",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Citrus Burst Perfume",
+    "images": [
+      "product_10.png"
+    ],
+    "price": {
+      "50ml": 800,
+      "100ml": 1200,
+      "200ml": 1700
+    },
+    "description": "Invigorate your senses with our Citrus Burst Perfume, featuring fresh lemon and orange notes. This energizing fragrance lasts throughout the day.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Floral Dream Perfume",
+    "images": [
+      "product_11.png"
+    ],
+    "price": {
+      "50ml": 900,
+      "100ml": 1300,
+      "200ml": 1800
+    },
+    "description": "Embrace elegance with our Floral Dream Perfume, blending rose and jasmine essences. A timeless fragrance that's perfect for special occasions.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Woody Spice Perfume",
+    "images": [
+      "product_12.png"
+    ],
+    "price": {
+      "50ml": 700,
+      "100ml": 1100,
+      "200ml": 1600
+    },
+    "description": "Discover depth with our Woody Spice Perfume, combining sandalwood and cinnamon. This warm, earthy scent is perfect for evening wear.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Ocean Breeze Perfume",
+    "images": [
+      "product_13.png"
+    ],
+    "price": {
+      "50ml": 840,
+      "100ml": 1240,
+      "200ml": 1760
+    },
+    "description": "Feel refreshed with our Ocean Breeze Perfume, evoking sea salt and aquatic notes. This crisp, clean fragrance is ideal for everyday wear.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Vanilla Musk Perfume",
+    "images": [
+      "product_14.png"
+    ],
+    "price": {
+      "50ml": 760,
+      "100ml": 1160,
+      "200ml": 1640
+    },
+    "description": "Indulge in sweetness with our Vanilla Musk Perfume, a warm and inviting fragrance. This comforting scent is perfect for cozy evenings.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Spicy Amber Perfume",
+    "images": [
+      "product_15.png"
+    ],
+    "price": {
+      "50ml": 880,
+      "100ml": 1280,
+      "200ml": 1780
+    },
+    "description": "Ignite passion with our Spicy Amber Perfume, featuring rich amber and spicy notes for a captivating scent. This bold fragrance makes a statement.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Fresh Mint Perfume",
+    "images": [
+      "product_16.png"
+    ],
+    "price": {
+      "50ml": 720,
+      "100ml": 1120,
+      "200ml": 1620
+    },
+    "description": "Awaken your day with our Fresh Mint Perfume, blending mint and green tea. This revitalizing scent provides an energizing start to your morning.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Exotic Oud Perfume",
+    "images": [
+      "product_17.png"
+    ],
+    "price": {
+      "50ml": 960,
+      "100ml": 1400,
+      "200ml": 1900
+    },
+    "description": "Experience luxury with our Exotic Oud Perfume, rich in oud wood and incense. This opulent fragrance is perfect for making a lasting impression.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Berry Bliss Perfume",
+    "images": [
+      "product_18.png"
+    ],
+    "price": {
+      "50ml": 780,
+      "100ml": 1180,
+      "200ml": 1680
+    },
+    "description": "Delight in fruitiness with our Berry Bliss Perfume, mixing berries and floral hints. This playful fragrance is perfect for daytime adventures.",
+    "category": "Body Care",
+    "type": "Perfume",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "200ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Hyaluronic Acid Serum",
+    "images": [
+      "product_19.png"
+    ],
+    "price": {
+      "30ml": 500,
+      "50ml": 800,
+      "100ml": 1200
+    },
+    "description": "Hydrate deeply with our Hyaluronic Acid Serum, locking in moisture for plump skin. This lightweight formula works for all skin types.",
+    "category": "Face Care",
+    "type": "Serum",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Vitamin C Brightening Serum",
+    "images": [
+      "product_20.png"
+    ],
+    "price": {
+      "30ml": 560,
+      "50ml": 900,
+      "100ml": 1300
+    },
+    "description": "Illuminate your complexion with our Vitamin C Brightening Serum, reducing dark spots. This powerful antioxidant helps revive dull skin.",
+    "category": "Face Care",
+    "type": "Serum",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Retinol Anti-Aging Serum",
+    "images": [
+      "product_21.png"
+    ],
+    "price": {
+      "30ml": 600,
+      "50ml": 1000,
+      "100ml": 1400
+    },
+    "description": "Smooth wrinkles with our Retinol Anti-Aging Serum, promoting youthful skin. This advanced formula boosts collagen production overnight.",
+    "category": "Face Care",
+    "type": "Serum",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Niacinamide Balancing Serum",
+    "images": [
+      "product_22.png"
+    ],
+    "price": {
+      "30ml": 440,
+      "50ml": 700,
+      "100ml": 1100
+    },
+    "description": "Control oil with our Niacinamide Balancing Serum, refining pores and texture. This multitasking serum helps calm inflammation and redness.",
+    "category": "Face Care",
+    "type": "Serum",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Peptide Firming Serum",
+    "images": [
+      "product_23.png"
+    ],
+    "price": {
+      "30ml": 640,
+      "50ml": 1040,
+      "100ml": 1500
+    },
+    "description": "Firm and lift with our Peptide Firming Serum, boosting collagen production. This targeted treatment helps restore skin's elasticity.",
+    "category": "Face Care",
+    "type": "Serum",
+    "sizes": [
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Volumizing Shampoo",
+    "images": [
+      "product_24.png"
+    ],
+    "price": {
+      "200ml": 300,
+      "400ml": 500,
+      "750ml": 800
+    },
+    "description": "Boost volume with our Volumizing Shampoo, adding body to fine hair. This formula gently cleanses while providing lift at the roots.",
+    "category": "Hair Care",
+    "type": "Shampoo",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Moisturizing Shampoo",
+    "images": [
+      "product_25.png"
+    ],
+    "price": {
+      "200ml": 360,
+      "400ml": 600,
+      "750ml": 900
+    },
+    "description": "Hydrate dry hair with our Moisturizing Shampoo, infused with natural oils. This nourishing formula helps restore moisture to parched strands.",
+    "category": "Hair Care",
+    "type": "Shampoo",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Clarifying Shampoo",
+    "images": [
+      "product_26.png"
+    ],
+    "price": {
+      "200ml": 400,
+      "400ml": 700,
+      "750ml": 1000
+    },
+    "description": "Deep clean with our Clarifying Shampoo, removing buildup for fresh hair. This weekly treatment revitalizes your scalp and hair.",
+    "category": "Hair Care",
+    "type": "Shampoo",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Anti-Dandruff Shampoo",
+    "images": [
+      "product_27.png"
+    ],
+    "price": {
+      "200ml": 320,
+      "400ml": 560,
+      "750ml": 840
+    },
+    "description": "Combat flakes with our Anti-Dandruff Shampoo, soothing the scalp. This medicated formula helps control itching and flaking.",
+    "category": "Hair Care",
+    "type": "Shampoo",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Color-Protect Shampoo",
+    "images": [
+      "product_28.png"
+    ],
+    "price": {
+      "200ml": 380,
+      "400ml": 640,
+      "750ml": 960
+    },
+    "description": "Preserve color with our Color-Protect Shampoo, for vibrant dyed hair. This sulfate-free formula helps extend the life of your color treatment.",
+    "category": "Hair Care",
+    "type": "Shampoo",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Fresh Citrus Body Spray",
+    "images": [
+      "product_29.png"
+    ],
+    "price": {
+      "150ml": 240,
+      "250ml": 400,
+      "500ml": 700
+    },
+    "description": "Refresh instantly with our Fresh Citrus Body Spray, light and zesty. This invigorating mist is perfect for a quick pick-me-up throughout the day.",
+    "category": "Body Care",
+    "type": "Body-Spray",
+    "sizes": [
+      "150ml",
+      "250ml",
+      "500ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Cool Mint Body Spray",
+    "images": [
+      "product_30.png"
+    ],
+    "price": {
+      "150ml": 280,
+      "250ml": 440,
+      "500ml": 760
+    },
+    "description": "Energize with our Cool Mint Body Spray, providing a cooling sensation. This refreshing formula awakens your senses and revitalizes your skin.",
+    "category": "Body Care",
+    "type": "Body-Spray",
+    "sizes": [
+      "150ml",
+      "250ml",
+      "500ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Vanilla Dream Body Spray",
+    "images": [
+      "product_31.png"
+    ],
+    "price": {
+      "150ml": 260,
+      "250ml": 420,
+      "500ml": 720
+    },
+    "description": "Sweeten your day with our Vanilla Dream Body Spray, warm and comforting. This cozy fragrance wraps you in a soothing vanilla embrace.",
+    "category": "Body Care",
+    "type": "Body-Spray",
+    "sizes": [
+      "150ml",
+      "250ml",
+      "500ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Ocean Wave Body Spray",
+    "images": [
+      "product_32.png"
+    ],
+    "price": {
+      "150ml": 300,
+      "250ml": 500,
+      "500ml": 800
+    },
+    "description": "Evoke the sea with our Ocean Wave Body Spray, fresh and aquatic. This breezy scent transports you to a coastal paradise with every spritz.",
+    "category": "Body Care",
+    "type": "Body-Spray",
+    "sizes": [
+      "150ml",
+      "250ml",
+      "500ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Berry Fresh Body Spray",
+    "images": [
+      "product_33.png"
+    ],
+    "price": {
+      "150ml": 220,
+      "250ml": 360,
+      "500ml": 640
+    },
+    "description": "Burst with fruitiness using our Berry Fresh Body Spray, lively and sweet. This playful fragrance combines mixed berries for a delightful experience.",
+    "category": "Body Care",
+    "type": "Body-Spray",
+    "sizes": [
+      "150ml",
+      "250ml",
+      "500ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Gentle Foaming Cleanser",
+    "images": [
+      "product_34.png"
+    ],
+    "price": {
+      "100ml": 300,
+      "200ml": 500,
+      "400ml": 800
+    },
+    "description": "Cleanse softly with our Gentle Foaming Cleanser, suitable for sensitive skin. This pH-balanced formula removes impurities without stripping natural oils.",
+    "category": "Face Care",
+    "type": "Cleanser",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Oil-Control Cleanser",
+    "images": [
+      "product_35.png"
+    ],
+    "price": {
+      "100ml": 360,
+      "200ml": 600,
+      "400ml": 900
+    },
+    "description": "Mattify with our Oil-Control Cleanser, reducing excess sebum. This deep-cleansing formula helps minimize shine throughout the day.",
+    "category": "Face Care",
+    "type": "Cleanser",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Hydrating Milk Cleanser",
+    "images": [
+      "product_36.png"
+    ],
+    "price": {
+      "100ml": 400,
+      "200ml": 700,
+      "400ml": 1000
+    },
+    "description": "Moisturize while cleaning with our Hydrating Milk Cleanser, creamy and nourishing. This gentle formula is perfect for dry or dehydrated skin types.",
+    "category": "Face Care",
+    "type": "Cleanser",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Exfoliating Gel Cleanser",
+    "images": [
+      "product_37.png"
+    ],
+    "price": {
+      "100ml": 440,
+      "200ml": 760,
+      "400ml": 1100
+    },
+    "description": "Renew skin with our Exfoliating Gel Cleanser, gently removing dead cells. This daily formula reveals brighter, smoother skin without irritation.",
+    "category": "Face Care",
+    "type": "Cleanser",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Micellar Water Cleanser",
+    "images": [
+      "product_38.png"
+    ],
+    "price": {
+      "100ml": 320,
+      "200ml": 560,
+      "400ml": 840
+    },
+    "description": "Remove makeup easily with our Micellar Water Cleanser, no-rinse formula. This multitasking water cleanses, tones, and refreshes in one step.",
+    "category": "Face Care",
+    "type": "Cleanser",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Antibacterial Hand Wash",
+    "images": [
+      "product_39.png"
+    ],
+    "price": {
+      "250ml": 200,
+      "500ml": 360,
+      "1000ml": 600
+    },
+    "description": "Protect with our Antibacterial Hand Wash, killing germs while being gentle. This effective formula eliminates 99.9% of bacteria without drying hands.",
+    "category": "Body Care",
+    "type": "Hand-Wash",
+    "sizes": [
+      "250ml",
+      "500ml",
+      "1000ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Moisturizing Hand Wash",
+    "images": [
+      "product_40.png"
+    ],
+    "price": {
+      "250ml": 240,
+      "500ml": 400,
+      "1000ml": 700
+    },
+    "description": "Hydrate hands with our Moisturizing Hand Wash, infused with aloe vera. This nourishing formula cleanses while maintaining your skin's natural moisture barrier.",
+    "category": "Body Care",
+    "type": "Hand-Wash",
+    "sizes": [
+      "250ml",
+      "500ml",
+      "1000ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Citrus Scented Hand Wash",
+    "images": [
+      "product_41.png"
+    ],
+    "price": {
+      "250ml": 220,
+      "500ml": 380,
+      "1000ml": 640
+    },
+    "description": "Refresh with our Citrus Scented Hand Wash, zesty and invigorating. This uplifting formula leaves hands clean and smelling like fresh citrus fruits.",
+    "category": "Body Care",
+    "type": "Hand-Wash",
+    "sizes": [
+      "250ml",
+      "500ml",
+      "1000ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Lavender Calming Hand Wash",
+    "images": [
+      "product_42.png"
+    ],
+    "price": {
+      "250ml": 260,
+      "500ml": 440,
+      "1000ml": 760
+    },
+    "description": "Soothe with our Lavender Calming Hand Wash, relaxing and mild. This gentle formula features lavender essential oil for a calming handwashing experience.",
+    "category": "Body Care",
+    "type": "Hand-Wash",
+    "sizes": [
+      "250ml",
+      "500ml",
+      "1000ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Tea Tree Purifying Hand Wash",
+    "images": [
+      "product_43.png"
+    ],
+    "price": {
+      "250ml": 280,
+      "500ml": 480,
+      "1000ml": 800
+    },
+    "description": "Purify with our Tea Tree Purifying Hand Wash, natural and effective. This formula uses tea tree oil's natural antiseptic properties for thorough cleansing.",
+    "category": "Body Care",
+    "type": "Hand-Wash",
+    "sizes": [
+      "250ml",
+      "500ml",
+      "1000ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Matte Red Lipstick",
+    "images": [
+      "product_44.png"
+    ],
+    "price": {
+      "3g": 300,
+      "5g": 500
+    },
+    "description": "Achieve bold lips with our Matte Red Lipstick, long-lasting and velvety. This highly pigmented formula provides full coverage with a comfortable wear.",
+    "category": "Face Care",
+    "type": "Lip-Product",
+    "sizes": [
+      "3g",
+      "5g"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Hydrating Lip Balm",
+    "images": [
+      "product_45.png"
+    ],
+    "price": {
+      "4g": 200,
+      "8g": 360
+    },
+    "description": "Moisturize with our Hydrating Lip Balm, enriched with shea butter for soft lips. This nourishing formula provides instant relief for dry, chapped lips.",
+    "category": "Face Care",
+    "type": "Lip-Product",
+    "sizes": [
+      "4g",
+      "8g"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Glossy Pink Lip Gloss",
+    "images": [
+      "product_46.png"
+    ],
+    "price": {
+      "5ml": 240,
+      "10ml": 400
+    },
+    "description": "Shine bright with our Glossy Pink Lip Gloss, non-sticky and plumping. This formula gives you a high-shine finish with a subtle hint of color.",
+    "category": "Face Care",
+    "type": "Lip-Product",
+    "sizes": [
+      "5ml",
+      "10ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Vitamin E Lip Serum",
+    "images": [
+      "product_47.png"
+    ],
+    "price": {
+      "10ml": 360,
+      "20ml": 600
+    },
+    "description": "Repair and nourish with our Vitamin E Lip Serum, for smoother lips. This intensive treatment helps restore softness and suppleness to your lips.",
+    "category": "Face Care",
+    "type": "Lip-Product",
+    "sizes": [
+      "10ml",
+      "20ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Nude Matte Lipstick",
+    "images": [
+      "product_48.png"
+    ],
+    "price": {
+      "3g": 280,
+      "5g": 480
+    },
+    "description": "Go natural with our Nude Matte Lipstick, perfect for everyday wear. This versatile shade complements all skin tones with a sophisticated matte finish.",
+    "category": "Face Care",
+    "type": "Lip-Product",
+    "sizes": [
+      "3g",
+      "5g"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Aloe Vera Body Lotion",
+    "images": [
+      "product_49.png"
+    ],
+    "price": {
+      "200ml": 300,
+      "400ml": 500,
+      "750ml": 800
+    },
+    "description": "Soothe skin with our Aloe Vera Body Lotion, cooling and hydrating. This lightweight formula absorbs quickly to provide instant relief for dry skin.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": true,
+    "inStock": true
+  },
+  {
+    "title": "Shea Butter Hand Lotion",
+    "images": [
+      "product_50.png"
+    ],
+    "price": {
+      "100ml": 240,
+      "200ml": 400,
+      "400ml": 700
+    },
+    "description": "Nourish hands with our Shea Butter Hand Lotion, rich and creamy. This intensive formula provides long-lasting moisture for overworked hands.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Coconut Moisturizing Lotion",
+    "images": [
+      "product_51.png"
+    ],
+    "price": {
+      "200ml": 360,
+      "400ml": 600,
+      "750ml": 900
+    },
+    "description": "Hydrate deeply with our Coconut Moisturizing Lotion, tropical and light. Hydrate deeply with our Coconut Moisturizing Lotion, tropical and light.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Lavender Relaxing Lotion",
+    "images": [
+      "product_52.png"
+    ],
+    "price": {
+      "100ml": 280,
+      "200ml": 440,
+      "400ml": 760
+    },
+    "description": "Calm your skin with our Lavender Relaxing Lotion, aromatic and soothing. Calm your skin with our Lavender Relaxing Lotion, aromatic and soothing.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Vitamin E Enriched Lotion",
+    "images": [
+      "product_53.png"
+    ],
+    "price": {
+      "200ml": 400,
+      "400ml": 700,
+      "750ml": 1000
+    },
+    "description": "Protect and repair with our Vitamin E Enriched Lotion, antioxidant-rich. Protect and repair with our Vitamin E Enriched Lotion, antioxidant-rich.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "200ml",
+      "400ml",
+      "750ml"
+    ],
+    "popular": false,
+    "inStock": true
+  },
+  {
+    "title": "Unscented Sensitive Lotion",
+    "images": [
+      "product_54.png"
+    ],
+    "price": {
+      "100ml": 320,
+      "200ml": 560,
+      "400ml": 840
+    },
+    "description": "Gentle care with our Unscented Sensitive Lotion, for delicate skin. Gentle care with our Unscented Sensitive Lotion, for delicate skin.",
+    "category": "Body Care",
+    "type": "Lotion",
+    "sizes": [
+      "100ml",
+      "200ml",
+      "400ml"
+    ],
+    "popular": false,
+    "inStock": true
+  }
+]

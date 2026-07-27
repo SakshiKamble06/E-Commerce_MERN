@@ -107,6 +107,9 @@ const addToCart=async(req,res)=>{
         }
 
 
+        await cart.populate("products.product_id");
+
+
         res.status(200).json({
             success:true,
             message:"Product added to cart",
@@ -179,6 +182,14 @@ const increaseQuantity=async(req,res)=>{
         });
 
 
+        if(!cart){
+            return res.status(404).json({
+                success:false,
+                message:"Cart not found"
+            });
+        }
+
+
         const item=cart.products.find(
             product=>
             product.product_id.toString()===req.params.PRODUCT_ID
@@ -214,6 +225,8 @@ const increaseQuantity=async(req,res)=>{
 
         await cart.save();
 
+        await cart.populate("products.product_id");
+
 
         res.status(200).json({
             success:true,
@@ -242,6 +255,14 @@ const decreaseQuantity=async(req,res)=>{
         const cart=await Cart.findOne({
             user_id:req.user.id
         });
+
+
+        if(!cart){
+            return res.status(404).json({
+                success:false,
+                message:"Cart not found"
+            });
+        }
 
 
         const item=cart.products.find(
@@ -274,6 +295,8 @@ const decreaseQuantity=async(req,res)=>{
 
 
         await cart.save();
+
+        await cart.populate("products.product_id");
 
 
         res.status(200).json({
@@ -345,6 +368,14 @@ const updateQuantity=async(req,res)=>{
         });
 
 
+        if(!cart){
+            return res.status(404).json({
+                success:false,
+                message:"Cart not found"
+            });
+        }
+
+
         const item=cart.products.find(
             product=>
             product.product_id.toString()===req.params.PRODUCT_ID
@@ -365,6 +396,8 @@ const updateQuantity=async(req,res)=>{
 
 
         await cart.save();
+
+        await cart.populate("products.product_id");
 
 
         res.status(200).json({
@@ -396,6 +429,14 @@ const removeProduct=async(req,res)=>{
         });
 
 
+        if(!cart){
+            return res.status(404).json({
+                success:false,
+                message:"Cart not found"
+            });
+        }
+
+
         cart.products=
         cart.products.filter(
             item=>
@@ -404,6 +445,8 @@ const removeProduct=async(req,res)=>{
 
 
         await cart.save();
+
+        await cart.populate("products.product_id");
 
 
         res.status(200).json({
@@ -433,6 +476,15 @@ const clearCart=async(req,res)=>{
         const cart=await Cart.findOne({
             user_id:req.user.id
         });
+
+
+        if(!cart){
+            return res.status(200).json({
+                success:true,
+                message:"Cart already empty",
+                cart:{ products:[] }
+            });
+        }
 
 
         cart.products=[];

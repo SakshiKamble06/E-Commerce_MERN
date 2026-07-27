@@ -118,7 +118,7 @@ const uploadProfileImage=async(req,res)=>{
         const user=await User.findByIdAndUpdate(
             req.user.id,
             {
-                profileImage:`/uploads/users/${req.file.filename}`
+                profileImage:`/uploads/profiles/${req.file.filename}`
             },
             {
                 new:true

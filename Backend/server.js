@@ -16,6 +16,15 @@ app.use(cors({
     credentials:true
 }));
 
+// Stripe webhook needs the RAW body (not JSON-parsed) to verify the
+// signature, so it must be registered before express.json().
+const { stripeWebhook } = require("./controllers/paymentController");
+app.post(
+    "/api/payments/webhook",
+    express.raw({ type: "application/json" }),
+    stripeWebhook
+);
+
 app.use(express.json());
 app.use(express.urlencoded({extended:true}));
 app.use(cookieParser());
@@ -32,8 +41,9 @@ const brandRoutes=require("./routes/brandRoutes");
 const categoryRoutes=require("./routes/categoryRoutes");
 const productRoutes=require("./routes/productRoutes");
 const cartRoutes=require("./routes/cartRoutes");
-// const orderRoutes=require("./routes/orderRoutes");
-// const reviewRoutes=require("./routes/reviewRoutes");
+const orderRoutes=require("./routes/orderRoutes");
+const reviewRoutes=require("./routes/reviewRoutes");
+const paymentRoutes=require("./routes/paymentRoutes");
 
 
 app.use("/api/auth",authRoutes);
@@ -42,8 +52,9 @@ app.use("/api/brands",brandRoutes);
 app.use("/api/categories",categoryRoutes);
 app.use("/api/products",productRoutes);
 app.use("/api/cart",cartRoutes);
-// app.use("/api/orders",orderRoutes);
-// app.use("/api/reviews",reviewRoutes);
+app.use("/api/orders",orderRoutes);
+app.use("/api/reviews",reviewRoutes);
+app.use("/api/payments",paymentRoutes);
 
 
 // Default Route

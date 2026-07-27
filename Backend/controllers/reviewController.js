@@ -93,6 +93,17 @@ const createReview = async (req, res) => {
         });
 
 
+        product.reviews.push({
+
+            user_id:req.user.id,
+            rating,
+            comment
+
+        });
+
+        await product.save();
+
+
 
 
 
@@ -270,6 +281,12 @@ const updateReview = async(req,res)=>{
         await review.save();
 
 
+        await Product.updateOne(
+            { _id: review.product, "reviews.user_id": review.user },
+            { $set: { "reviews.$.rating": review.rating, "reviews.$.comment": review.comment } }
+        );
+
+
 
 
 
@@ -372,6 +389,12 @@ const deleteReview = async(req,res)=>{
 
         await Review.findByIdAndDelete(
             req.params.id
+        );
+
+
+        await Product.updateOne(
+            { _id: review.product },
+            { $pull: { reviews: { user_id: review.user } } }
         );
 
 

@@ -149,6 +149,19 @@ const createOrder=async(req,res)=>{
         );
 
 
+        // For Cash on Delivery, the order is confirmed right away, so email now.
+        // For online payment, the confirmation email is sent after Stripe
+        // confirms payment (see paymentController.markOrderPaid).
+        if(paymentMethod==="cash_on_delivery"){
+
+            const user=await require("../models/userModel").findById(req.user.id);
+
+            if(user){
+                await sendOrderConfirmationEmail(user,order);
+            }
+
+        }
+
 
         res.status(201).json({
             success:true,

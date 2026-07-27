@@ -55,7 +55,8 @@ const register=async(req,res)=>{
             password,
             contactNumber,
             role:"customer",
-            isActive:true
+            isActive:true,
+            profileImage:req.file ? `/uploads/profiles/${req.file.filename}` : ""
 
         });
 
