@@ -14,6 +14,10 @@ const emptyForm = {
   quantity: "",
 };
 
+// Realistic, affordable price points (in ₹) for a natural skincare product —
+// shown as quick-select buttons so admins don't accidentally enter USD-scale numbers.
+const AFFORDABLE_PRICE_PRESETS = [199, 299, 499, 699, 999, 1499, 1999];
+
 const ProductFormModal = ({ show, onClose, onSaved, editingProduct }) => {
   const { categories, brands } = useApp();
   const [form, setForm] = useState(emptyForm);
@@ -128,7 +132,7 @@ const ProductFormModal = ({ show, onClose, onSaved, editingProduct }) => {
               </Form.Select>
             </Col>
             <Col sm={4}>
-              <Form.Label className="small fw-medium">Price (₹)</Form.Label>
+              <Form.Label className="small fw-medium">Price (₹) — Indian Rupees</Form.Label>
               <Form.Control
                 type="number"
                 min="0"
@@ -136,6 +140,22 @@ const ProductFormModal = ({ show, onClose, onSaved, editingProduct }) => {
                 value={form.price}
                 onChange={(e) => setForm((f) => ({ ...f, price: e.target.value }))}
               />
+              <div className="d-flex flex-wrap gap-1 mt-2">
+                {AFFORDABLE_PRICE_PRESETS.map((preset) => (
+                  <button
+                    type="button"
+                    key={preset}
+                    className="btn btn-outline-secondary btn-sm py-0 px-2"
+                    style={{ fontSize: "11px" }}
+                    onClick={() => setForm((f) => ({ ...f, price: String(preset) }))}
+                  >
+                    ₹{preset}
+                  </button>
+                ))}
+              </div>
+              <div className="text-muted mt-1" style={{ fontSize: "11px" }}>
+                Enter the price in ₹ (Indian Rupees) at a realistic, affordable level — not USD.
+              </div>
             </Col>
             <Col sm={4}>
               <Form.Label className="small fw-medium">Discount (%)</Form.Label>

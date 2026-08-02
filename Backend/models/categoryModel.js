@@ -14,6 +14,11 @@ const categorySchema = new mongoose.Schema(
       required: [true, "Category image is required"],
     },
 
+    categoryImages: {
+      type: [String],
+      default: [],
+    },
+
     isActive: {
       type: Boolean,
       default: true,

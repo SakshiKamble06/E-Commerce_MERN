@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <defs>
+    <linearGradient id="skincareBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbeef1"/>
+      <stop offset="100%" stop-color="#f3d9e0"/>
+    </linearGradient>
+    <linearGradient id="bottleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c98a9c"/>
+      <stop offset="100%" stop-color="#a8456b"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" fill="url(#skincareBg)"/>
+  <circle cx="400" cy="40" r="90" fill="#c9a15a" opacity="0.12"/>
+  <circle cx="60" cy="230" r="70" fill="#a8456b" opacity="0.08"/>
+
+  <!-- serum bottle -->
+  <g transform="translate(60,70)">
+    <rect x="18" y="0" width="24" height="18" rx="4" fill="#c9a15a"/>
+    <rect x="0" y="18" width="60" height="110" rx="14" fill="url(#bottleGrad)"/>
+    <rect x="8" y="60" width="44" height="50" rx="8" fill="#fff" opacity="0.18"/>
+  </g>
+
+  <!-- leaf accents -->
+  <g transform="translate(150,60)" fill="#7a9e7e" opacity="0.85">
+    <path d="M0 40 C 20 0, 60 0, 80 20 C 60 40, 20 60, 0 40 Z"/>
+  </g>
+  <g transform="translate(150,110) rotate(30)" fill="#96b399" opacity="0.7">
+    <path d="M0 40 C 20 0, 60 0, 80 20 C 60 40, 20 60, 0 40 Z"/>
+  </g>
+
+  <text x="220" y="90" font-family="Georgia, 'Playfair Display', serif" font-size="30" font-weight="700" fill="#4a2c3a">Glow-Up</text>
+  <text x="220" y="122" font-family="Georgia, 'Playfair Display', serif" font-size="30" font-weight="700" fill="#4a2c3a">Skincare</text>
+  <text x="220" y="150" font-family="Poppins, sans-serif" font-size="14" fill="#7a4258">Serums &amp; oils for radiant skin</text>
+  <rect x="220" y="170" width="130" height="34" rx="17" fill="#c9a15a"/>
+  <text x="285" y="192" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#fff">Shop Skincare</text>
+</svg>

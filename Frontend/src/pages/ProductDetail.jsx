@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
+import { useDispatch } from "react-redux";
 import { toast } from "react-toastify";
 import { Container, Row, Col, Card, Button, Form } from "react-bootstrap";
 import api from "../api/axios.js";
@@ -7,10 +8,12 @@ import Loader from "../components/Loader.jsx";
 import StarRating from "../components/StarRating.jsx";
 import { formatINR, resolveImage, finalPrice } from "../utils/format.js";
 import { useApp } from "../context/AppContext.jsx";
+import { addToCart } from "../redux/cartSlice.js";
 
 const ProductDetail = () => {
   const { id } = useParams();
-  const { addToCart, user } = useApp();
+  const { user } = useApp();
+  const dispatch = useDispatch();
 
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -148,10 +151,16 @@ const ProductDetail = () => {
               <span className="fs-4 text-price fw-semibold">{formatINR(price)}</span>
               {product.discount > 0 && (
                 <>
-                  <span className="text-muted text-decoration-line-through ms-2 small">{formatINR(product.price)}</span>
+                  <span className="text-muted text-decoration-line-through ms-2 small">MRP {formatINR(product.price)}</span>
                   <span className="text-success ms-2 small fw-medium">({product.discount}% off)</span>
                 </>
               )}
+              {product.discount > 0 && (
+                <div className="small text-success fw-medium mt-1">
+                  You save {formatINR(product.price - price)}
+                </div>
+              )}
+              <div className="small text-muted mt-1">Inclusive of all taxes</div>
             </div>
 
             <p className="small text-secondary" style={{ whiteSpace: "pre-line", lineHeight: 1.6 }}>
@@ -185,7 +194,13 @@ const ProductDetail = () => {
               )}
 
               <Button
-                onClick={() => addToCart(product._id, qty)}
+                onClick={() => {
+                  if (!user) {
+                    toast.info("Please log in to add items to your cart");
+                    return;
+                  }
+                  dispatch(addToCart({ product_id: product._id, quantity: qty }));
+                }}
                 disabled={!product.isAvailable}
                 className="btn-cta rounded-pill w-100 mb-2 border"
               >

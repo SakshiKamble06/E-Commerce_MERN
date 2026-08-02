@@ -9,7 +9,9 @@ const {
     createReview,
     getProductReviews,
     updateReview,
-    deleteReview
+    deleteReview,
+    getAllReviews,
+    getRecentReviews
 
 } = require("../controllers/reviewController");
 
@@ -34,6 +36,16 @@ router.get(
     "/getProductReviews/:productId",
 
     getProductReviews
+
+);
+
+// Get Recent Reviews (for homepage testimonials)
+
+router.get(
+
+    "/getRecentReviews",
+
+    getRecentReviews
 
 );
 
@@ -78,6 +90,21 @@ router.delete(
 
 
 // ================= ADMIN ROUTE =================
+
+
+// Get All Reviews (Admin)
+
+router.get(
+
+    "/getAllReviews",
+
+    authMiddleware,
+
+    authorizeRoles("admin"),
+
+    getAllReviews
+
+);
 
 
 // Admin Delete Review

@@ -11,6 +11,7 @@ import Home from "./pages/Home.jsx";
 import ProductList from "./pages/ProductList.jsx";
 import ProductDetail from "./pages/ProductDetail.jsx";
 import Cart from "./pages/Cart.jsx";
+import Wishlist from "./pages/Wishlist.jsx";
 import Checkout from "./pages/Checkout.jsx";
 import OrderSuccess from "./pages/OrderSuccess.jsx";
 import MyOrders from "./pages/MyOrders.jsx";
@@ -41,6 +42,7 @@ function App() {
           <Route path="/product/:id" element={<ProductDetail />} />
 
           <Route path="/cart" element={<Cart />} />
+          <Route path="/wishlist" element={<Wishlist />} />
           <Route
             path="/checkout"
             element={

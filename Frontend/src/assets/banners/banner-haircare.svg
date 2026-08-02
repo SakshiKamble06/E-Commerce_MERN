@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <defs>
+    <linearGradient id="hairBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff3e6"/>
+      <stop offset="100%" stop-color="#f3e0c8"/>
+    </linearGradient>
+    <linearGradient id="jarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8cfa0"/>
+      <stop offset="100%" stop-color="#c9a15a"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" fill="url(#hairBg)"/>
+  <circle cx="420" cy="200" r="90" fill="#a8456b" opacity="0.1"/>
+  <circle cx="40" cy="30" r="60" fill="#c9a15a" opacity="0.15"/>
+
+  <!-- oil drop -->
+  <g transform="translate(60,60)">
+    <path d="M40 0 C 60 40, 78 65, 40 95 C 2 65, 20 40, 40 0 Z" fill="url(#jarGrad)"/>
+    <ellipse cx="40" cy="55" rx="10" ry="14" fill="#fff" opacity="0.25"/>
+  </g>
+
+  <text x="220" y="90" font-family="Georgia, 'Playfair Display', serif" font-size="30" font-weight="700" fill="#4a2c3a">Nourishing</text>
+  <text x="220" y="122" font-family="Georgia, 'Playfair Display', serif" font-size="30" font-weight="700" fill="#4a2c3a">Hair Oils</text>
+  <text x="220" y="150" font-family="Poppins, sans-serif" font-size="14" fill="#7a4258">Cold-pressed, root to tip</text>
+  <rect x="220" y="170" width="130" height="34" rx="17" fill="#a8456b"/>
+  <text x="285" y="192" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#fff">Shop Hair Care</text>
+</svg>

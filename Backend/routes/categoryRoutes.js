@@ -24,7 +24,10 @@ router.post(
     "/createCategory",
     authMiddleware,
     authorizeRoles("admin"),
-    upload("categories").single("image"),
+    upload("categories").fields([
+        { name: "image", maxCount: 1 },
+        { name: "images", maxCount: 6 },
+    ]),
     createCategory
 );
 
@@ -64,7 +67,10 @@ router.put(
     "/updateCategory/:CATEGORY_ID",
     authMiddleware,
     authorizeRoles("admin"),
-    upload("categories").single("categoryImage"),
+    upload("categories").fields([
+        { name: "categoryImage", maxCount: 1 },
+        { name: "images", maxCount: 6 },
+    ]),
     updateCategory
 );
 

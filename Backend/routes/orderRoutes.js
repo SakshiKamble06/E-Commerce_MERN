@@ -8,7 +8,8 @@ const{
     cancelOrder,
     getAllOrders,
     updateOrderStatus,
-    getVendorOrders
+    getVendorOrders,
+    createVendorOrder
 }=require("../controllers/orderController");
 
 const authMiddleware=require("../middleware/authMiddleware");
@@ -78,6 +79,16 @@ router.get(
     authMiddleware,
     authorizeRoles("vendor"),
     getVendorOrders
+);
+
+
+// CREATE VENDOR ORDER (manual/offline order for vendor's own products)
+
+router.post(
+    "/createVendorOrder",
+    authMiddleware,
+    authorizeRoles("vendor","admin"),
+    createVendorOrder
 );
 
 module.exports=router;

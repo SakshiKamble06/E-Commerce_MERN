@@ -4,6 +4,7 @@ import { Card, Table, Button } from "react-bootstrap";
 import api from "../../api/axios.js";
 import Loader from "../../components/Loader.jsx";
 import ProductFormModal from "../../components/admin/ProductFormModal.jsx";
+import StarRating from "../../components/StarRating.jsx";
 import { formatINR, resolveImage } from "../../utils/format.js";
 
 const AdminProducts = () => {
@@ -67,6 +68,7 @@ const AdminProducts = () => {
                 <th>Category</th>
                 <th>Brand</th>
                 <th>Price</th>
+                <th>Rating</th>
                 <th>Stock</th>
                 <th></th>
               </tr>
@@ -82,6 +84,9 @@ const AdminProducts = () => {
                   <td>{p.brand_id?.brandName || "—"}</td>
                   <td>{formatINR(p.price)}</td>
                   <td>
+                    <StarRating rating={p.averageRating || 0} count={p.totalReviews || 0} size={12} />
+                  </td>
+                  <td>
                     <span className={p.quantity > 0 ? "text-success" : "text-price"}>{p.quantity}</span>
                   </td>
                   <td className="text-end">
@@ -96,7 +101,7 @@ const AdminProducts = () => {
               ))}
               {products.length === 0 && (
                 <tr>
-                  <td colSpan={7} className="text-center text-muted py-4">No products yet.</td>
+                  <td colSpan={8} className="text-center text-muted py-4">No products yet.</td>
                 </tr>
               )}
             </tbody>

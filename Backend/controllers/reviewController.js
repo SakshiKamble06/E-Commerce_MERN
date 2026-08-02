@@ -432,9 +432,114 @@ const deleteReview = async(req,res)=>{
 };
 
 
+// ================= GET ALL REVIEWS (ADMIN) =================
+
+
+const getAllReviews = async (req, res) => {
+
+    try {
+
+        const reviews = await Review.find()
+
+        .populate(
+            "user",
+            "name email profileImage"
+        )
+
+        .populate(
+            "product",
+            "name mainImage"
+        )
+
+        .sort({
+            createdAt: -1
+        });
+
+
+        res.status(200).json({
+
+            success: true,
+
+            count: reviews.length,
+
+            reviews
+
+        });
+
+    } catch (error) {
+
+        res.status(500).json({
+
+            success: false,
+            message: error.message
+
+        });
+
+    }
+
+};
+
+
+// ================= GET RECENT REVIEWS (PUBLIC — for homepage testimonials) =================
+
+
+const getRecentReviews = async (req, res) => {
+
+    try {
+
+        const limit = Math.min(Number(req.query.limit) || 8, 20);
+
+        const reviews = await Review.find({
+            rating: { $gte: 4 },
+            comment: { $exists: true, $ne: "" }
+        })
+
+        .populate(
+            "user",
+            "name profileImage"
+        )
+
+        .populate(
+            "product",
+            "name mainImage"
+        )
+
+        .sort({
+            createdAt: -1
+        })
+
+        .limit(limit);
+
+
+        res.status(200).json({
+
+            success: true,
+
+            count: reviews.length,
+
+            reviews
+
+        });
+
+    } catch (error) {
+
+        res.status(500).json({
+
+            success: false,
+            message: error.message
+
+        });
+
+    }
+
+};
+
+
 module.exports = {
     createReview,
     getProductReviews,
     updateReview,
-    deleteReview
+    deleteReview,
+    getAllReviews,
+    getRecentReviews
 };

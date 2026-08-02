@@ -1,16 +1,25 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
+import { useDispatch } from "react-redux";
 import { toast } from "react-toastify";
 import api from "../api/axios.js";
+import { fetchCart as fetchCartThunk, resetCart } from "../redux/cartSlice.js";
 
 const AppContext = createContext(null);
 
 export const AppProvider = ({ children }) => {
+  const dispatch = useDispatch();
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(() => localStorage.getItem("token"));
-  const [cart, setCart] = useState({ products: [] });
   const [authChecked, setAuthChecked] = useState(false);
   const [categories, setCategories] = useState([]);
   const [brands, setBrands] = useState([]);
+  const [wishlist, setWishlist] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem("wishlist") || "[]");
+    } catch {
+      return [];
+    }
+  });
 
   // ---------------- AUTH ----------------
 
@@ -55,66 +64,17 @@ export const AppProvider = ({ children }) => {
     localStorage.removeItem("token");
     setToken(null);
     setUser(null);
-    setCart({ products: [] });
+    dispatch(resetCart());
     toast.info("Logged out");
   };
 
-  // ---------------- CART ----------------
-
-  const fetchCart = useCallback(async () => {
-    if (!token) return;
-    try {
-      const { data } = await api.get("/api/cart/getCart");
-      setCart(data.cart || { products: [] });
-    } catch {
-      // customer-only route; ignore for non-customers
-    }
-  }, [token]);
+  // ---------------- CART (managed via Redux — see redux/cartSlice.js) ----------------
 
   useEffect(() => {
     if (user?.role === "customer") {
-      fetchCart();
+      dispatch(fetchCartThunk());
     }
-  }, [user, fetchCart]);
-
-  const addToCart = async (product_id, quantity = 1) => {
-    if (!token) {
-      toast.info("Please log in to add items to your cart");
-      return false;
-    }
-    try {
-      const { data } = await api.post("/api/cart/addToCart", { product_id, quantity });
-      setCart(data.cart);
-      toast.success("Added to cart");
-      return true;
-    } catch (error) {
-      toast.error(error?.response?.data?.message || "Could not add to cart");
-      return false;
-    }
-  };
-
-  const increaseQuantity = async (productId) => {
-    const { data } = await api.put(`/api/cart/increaseQuantity/${productId}`);
-    setCart(data.cart);
-  };
-
-  const decreaseQuantity = async (productId) => {
-    const { data } = await api.put(`/api/cart/decreaseQuantity/${productId}`);
-    setCart(data.cart);
-  };
-
-  const removeFromCart = async (productId) => {
-    const { data } = await api.delete(`/api/cart/removeProduct/${productId}`);
-    setCart(data.cart);
-    toast.info("Removed from cart");
-  };
-
-  const clearCart = async () => {
-    const { data } = await api.delete("/api/cart/clearCart");
-    setCart(data.cart);
-  };
-
-  const cartCount = (cart?.products || []).reduce((sum, item) => sum + item.quantity, 0);
+  }, [user, dispatch]);
 
   // ---------------- CATALOG (categories / brands, loaded once) ----------------
 
@@ -129,6 +89,26 @@ export const AppProvider = ({ children }) => {
       .catch(() => {});
   }, []);
 
+  // ---------------- WISHLIST (stored locally per browser) ----------------
+
+  const toggleWishlist = (product) => {
+    setWishlist((prev) => {
+      const exists = prev.some((p) => p._id === product._id);
+      const next = exists
+        ? prev.filter((p) => p._id !== product._id)
+        : [...prev, product];
+      localStorage.setItem("wishlist", JSON.stringify(next));
+      toast[exists ? "info" : "success"](
+        exists ? "Removed from wishlist" : "Added to wishlist"
+      );
+      return next;
+    });
+  };
+
+  const isInWishlist = (productId) => wishlist.some((p) => p._id === productId);
+
+  const wishlistCount = wishlist.length;
+
   const value = {
     user,
     token,
@@ -137,16 +117,12 @@ export const AppProvider = ({ children }) => {
     register,
     logout,
     fetchMe,
-    cart,
-    cartCount,
-    fetchCart,
-    addToCart,
-    increaseQuantity,
-    decreaseQuantity,
-    removeFromCart,
-    clearCart,
     categories,
     brands,
+    wishlist,
+    wishlistCount,
+    toggleWishlist,
+    isInWishlist,
   };
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

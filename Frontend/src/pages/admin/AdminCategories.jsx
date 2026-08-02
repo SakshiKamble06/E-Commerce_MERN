@@ -12,6 +12,7 @@ const AdminCategories = () => {
   const [editing, setEditing] = useState(null);
   const [name, setName] = useState("");
   const [image, setImage] = useState(null);
+  const [galleryImages, setGalleryImages] = useState([]);
   const [saving, setSaving] = useState(false);
 
   const load = () => {
@@ -31,6 +32,7 @@ const AdminCategories = () => {
     setEditing(null);
     setName("");
     setImage(null);
+    setGalleryImages([]);
     setShowModal(true);
   };
 
@@ -38,6 +40,7 @@ const AdminCategories = () => {
     setEditing(cat);
     setName(cat.categoryName);
     setImage(null);
+    setGalleryImages([]);
     setShowModal(true);
   };
 
@@ -47,6 +50,8 @@ const AdminCategories = () => {
     try {
       const fd = new FormData();
       fd.append("categoryName", name);
+      galleryImages.forEach((f) => fd.append("images", f));
+
       if (editing) {
         // update route's multer field is "categoryImage"
         if (image) fd.append("categoryImage", image);
@@ -57,7 +62,7 @@ const AdminCategories = () => {
       } else {
         // create route's multer field is "image"
         if (!image) {
-          toast.error("Please choose an image");
+          toast.error("Please choose a cover image");
           setSaving(false);
           return;
         }
@@ -113,6 +118,7 @@ const AdminCategories = () => {
             <thead>
               <tr className="text-muted">
                 <th>Image</th>
+                <th>Gallery</th>
                 <th>Name</th>
                 <th>Status</th>
                 <th></th>
@@ -123,6 +129,26 @@ const AdminCategories = () => {
                 <tr key={c._id}>
                   <td>
                     <img src={resolveImage(c.categoryImage)} alt={c.categoryName} style={{ width: 42, height: 42, objectFit: "cover" }} className="rounded" />
+                  </td>
+                  <td>
+                    {c.categoryImages && c.categoryImages.length > 0 ? (
+                      <div className="d-flex gap-1">
+                        {c.categoryImages.slice(0, 3).map((img, i) => (
+                          <img
+                            key={i}
+                            src={resolveImage(img)}
+                            alt=""
+                            style={{ width: 28, height: 28, objectFit: "cover" }}
+                            className="rounded border"
+                          />
+                        ))}
+                        {c.categoryImages.length > 3 && (
+                          <span className="text-muted align-self-center">+{c.categoryImages.length - 3}</span>
+                        )}
+                      </div>
+                    ) : (
+                      <span className="text-muted">—</span>
+                    )}
                   </td>
                   <td>{c.categoryName}</td>
                   <td>
@@ -144,7 +170,7 @@ const AdminCategories = () => {
                 </tr>
               ))}
               {categories.length === 0 && (
-                <tr><td colSpan={4} className="text-center text-muted py-4">No categories yet.</td></tr>
+                <tr><td colSpan={5} className="text-center text-muted py-4">No categories yet.</td></tr>
               )}
             </tbody>
           </Table>
@@ -159,10 +185,50 @@ const AdminCategories = () => {
           <Modal.Body>
             <Form.Label className="small fw-medium">Category Name</Form.Label>
             <Form.Control required value={name} onChange={(e) => setName(e.target.value)} className="mb-3" />
+
             <Form.Label className="small fw-medium">
-              Image {editing && "(leave blank to keep current)"}
+              Cover Image {editing && "(leave blank to keep current)"}
             </Form.Label>
-            <Form.Control type="file" accept="image/*" onChange={(e) => setImage(e.target.files[0])} />
+            <Form.Control type="file" accept="image/*" onChange={(e) => setImage(e.target.files[0])} className="mb-3" />
+
+            <Form.Label className="small fw-medium">
+              Gallery Images (optional — show multiple images for this category)
+            </Form.Label>
+            <Form.Control
+              type="file"
+              accept="image/*"
+              multiple
+              onChange={(e) => setGalleryImages([...e.target.files])}
+            />
+            {galleryImages.length > 0 && (
+              <div className="d-flex flex-wrap gap-2 mt-2">
+                {galleryImages.map((f, i) => (
+                  <img
+                    key={i}
+                    src={URL.createObjectURL(f)}
+                    alt=""
+                    style={{ width: 48, height: 48, objectFit: "cover" }}
+                    className="rounded border"
+                  />
+                ))}
+              </div>
+            )}
+            {editing && editing.categoryImages && editing.categoryImages.length > 0 && galleryImages.length === 0 && (
+              <div className="mt-2">
+                <div className="text-muted small mb-1">Current gallery (upload new files above to replace):</div>
+                <div className="d-flex flex-wrap gap-2">
+                  {editing.categoryImages.map((img, i) => (
+                    <img
+                      key={i}
+                      src={resolveImage(img)}
+                      alt=""
+                      style={{ width: 48, height: 48, objectFit: "cover" }}
+                      className="rounded border"
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
           </Modal.Body>
           <Modal.Footer>
             <Button variant="outline-secondary" type="button" onClick={() => setShowModal(false)}>Cancel</Button>

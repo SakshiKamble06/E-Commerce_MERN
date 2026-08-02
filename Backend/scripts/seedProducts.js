@@ -121,8 +121,11 @@ const run = async () => {
   const categoryNames = [...new Set(productsData.map((p) => p.category))];
   const brandNames = [...new Set(productsData.map((p) => p.type))];
 
-  // Categories/Brands require an image. We reuse the first available
-  // source image as a stand-in if a dedicated one doesn't exist.
+  // Categories/Brands require an image. Rather than reusing a single
+  // stand-in image for every category (which makes them all look
+  // identical), we use each category's own products' real images —
+  // the first matching product's first image becomes the category cover,
+  // and a couple more distinct product images become its gallery.
   const anyImage = fs.existsSync(SOURCE_IMAGES_DIR)
     ? fs.readdirSync(SOURCE_IMAGES_DIR).find((f) => /\.(png|jpe?g|webp)$/i.test(f))
     : null;
@@ -131,17 +134,34 @@ const run = async () => {
   for (const name of categoryNames) {
     let cat = await Category.findOne({ categoryName: name });
     if (!cat) {
-      let categoryImage = "";
-      if (anyImage) {
-        categoryImage = copyImageToUploads(anyImage) || "";
-      }
+      const productsInCategory = productsData.filter((p) => p.category === name);
+
+      // Gather up to 4 distinct source image filenames from this
+      // category's own products (cover + gallery), falling back to the
+      // generic placeholder only if the category has no product images.
+      const distinctImageFiles = [
+        ...new Set(productsInCategory.flatMap((p) => p.images || [])),
+      ].slice(0, 4);
+
+      const copiedImages = distinctImageFiles
+        .map((filename) => copyImageToUploads(filename))
+        .filter(Boolean);
+
+      const categoryImage =
+        copiedImages[0] ||
+        (anyImage ? copyImageToUploads(anyImage) : null) ||
+        "/uploads/categories/placeholder.png";
+
+      const categoryImages = copiedImages.slice(1);
+
       cat = await Category.create({
         categoryName: name,
-        categoryImage: categoryImage || "/uploads/categories/placeholder.png",
+        categoryImage,
+        categoryImages,
         createdBy: admin._id,
         updatedBy: admin._id,
       });
-      console.log(`✅ Created category: ${name}`);
+      console.log(`✅ Created category: ${name} (${copiedImages.length} distinct image(s))`);
     }
     categoryMap[name] = cat._id;
   }

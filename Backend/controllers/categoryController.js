@@ -17,7 +17,9 @@ const createCategory=async(req,res)=>{
         }
 
 
-        if(!req.file){
+        const mainFile = req.files?.image?.[0];
+
+        if(!mainFile){
             return res.status(400).json({
                 success:false,
                 message:"Category image is required"
@@ -38,11 +40,19 @@ const createCategory=async(req,res)=>{
         }
 
 
+        const galleryFiles = req.files?.images || [];
+        const categoryImages = galleryFiles.map(
+            (file) => `/uploads/categories/${file.filename}`
+        );
+
+
         const category=await Category.create({
 
             categoryName,
 
-            categoryImage:`/uploads/categories/${req.file.filename}`,
+            categoryImage:`/uploads/categories/${mainFile.filename}`,
+
+            categoryImages,
 
             createdBy:req.user.id,
 
@@ -187,10 +197,23 @@ const updateCategory=async(req,res)=>{
         };
 
 
-        if(req.file){
+        const mainFile = req.files?.categoryImage?.[0];
+
+        if(mainFile){
 
             updateData.categoryImage=
-            `/uploads/categories/${req.file.filename}`;
+            `/uploads/categories/${mainFile.filename}`;
+
+        }
+
+
+        const galleryFiles = req.files?.images || [];
+
+        if(galleryFiles.length > 0){
+
+            updateData.categoryImages = galleryFiles.map(
+                (file) => `/uploads/categories/${file.filename}`
+            );
 
         }
 

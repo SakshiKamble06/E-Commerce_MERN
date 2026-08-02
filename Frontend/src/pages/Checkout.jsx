@@ -1,10 +1,12 @@
 import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
+import { useSelector, useDispatch } from "react-redux";
 import { toast } from "react-toastify";
 import { Container, Row, Col, Card, Form, Button } from "react-bootstrap";
 import api from "../api/axios.js";
 import { useApp } from "../context/AppContext.jsx";
 import { formatINR, finalPrice } from "../utils/format.js";
+import { selectCartItems, fetchCart } from "../redux/cartSlice.js";
 
 const emptyAddress = {
   name: "",
@@ -18,9 +20,10 @@ const emptyAddress = {
 };
 
 const Checkout = () => {
-  const { cart, user, clearCart, fetchCart } = useApp();
+  const { user } = useApp();
+  const dispatch = useDispatch();
   const navigate = useNavigate();
-  const items = cart?.products || [];
+  const items = useSelector(selectCartItems);
 
   const [address, setAddress] = useState({
     ...emptyAddress,
@@ -91,7 +94,7 @@ const Checkout = () => {
         return;
       }
 
-      await fetchCart();
+      await dispatch(fetchCart());
       toast.success("Order placed successfully");
       navigate(`/order-success?orderId=${order._id}`);
     } catch (error) {

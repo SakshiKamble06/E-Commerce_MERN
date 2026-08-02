@@ -1,14 +1,17 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { useSelector, useDispatch } from "react-redux";
 import { FiTrash2 } from "react-icons/fi";
 import { Container, Row, Col, Card, Button } from "react-bootstrap";
 import { useApp } from "../context/AppContext.jsx";
 import { formatINR, resolveImage, finalPrice } from "../utils/format.js";
+import { selectCartItems, increaseQuantity, decreaseQuantity, removeFromCart } from "../redux/cartSlice.js";
 
 const Cart = () => {
-  const { cart, increaseQuantity, decreaseQuantity, removeFromCart, user } = useApp();
+  const { user } = useApp();
+  const dispatch = useDispatch();
   const navigate = useNavigate();
-  const items = cart?.products || [];
+  const items = useSelector(selectCartItems);
 
   const subtotal = items.reduce((sum, item) => {
     const product = item.product_id;
@@ -67,7 +70,7 @@ const Cart = () => {
                       <div className="d-flex align-items-center gap-3">
                         <div className="d-flex align-items-center border rounded">
                           <button
-                            onClick={() => decreaseQuantity(product._id)}
+                            onClick={() => dispatch(decreaseQuantity(product._id))}
                             className="btn btn-sm border-0"
                             disabled={item.quantity <= 1}
                           >
@@ -75,7 +78,7 @@ const Cart = () => {
                           </button>
                           <span className="px-2 small">{item.quantity}</span>
                           <button
-                            onClick={() => increaseQuantity(product._id)}
+                            onClick={() => dispatch(increaseQuantity(product._id))}
                             className="btn btn-sm border-0"
                             disabled={item.quantity >= product.quantity}
                           >
@@ -83,7 +86,7 @@ const Cart = () => {
                           </button>
                         </div>
                         <button
-                          onClick={() => removeFromCart(product._id)}
+                          onClick={() => dispatch(removeFromCart(product._id))}
                           className="btn btn-link text-link p-0 small d-flex align-items-center gap-1"
                         >
                           <FiTrash2 size={14} /> Remove
