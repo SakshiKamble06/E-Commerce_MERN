@@ -6,6 +6,7 @@ import { Container, Row, Col, Card, Button, Form } from "react-bootstrap";
 import api from "../api/axios.js";
 import Loader from "../components/Loader.jsx";
 import StarRating from "../components/StarRating.jsx";
+import StarRatingInput from "../components/StarRatingInput.jsx";
 import { formatINR, resolveImage, finalPrice } from "../utils/format.js";
 import { useApp } from "../context/AppContext.jsx";
 import { addToCart } from "../redux/cartSlice.js";
@@ -238,18 +239,13 @@ const ProductDetail = () => {
 
         <Form onSubmit={submitReview} className="border-top pt-3">
           <h6 className="fw-medium small mb-2">Write a review</h6>
-          <Form.Group className="d-flex align-items-center gap-2 mb-2">
+          <Form.Group className="d-flex align-items-center gap-2 mb-3">
             <Form.Label className="small mb-0">Rating:</Form.Label>
-            <Form.Select
+            <StarRatingInput
               value={reviewForm.rating}
-              onChange={(e) => setReviewForm((f) => ({ ...f, rating: e.target.value }))}
-              size="sm"
-              style={{ width: "140px" }}
-            >
-              {[5, 4, 3, 2, 1].map((n) => (
-                <option key={n} value={n}>{n} star{n > 1 ? "s" : ""}</option>
-              ))}
-            </Form.Select>
+              onChange={(star) => setReviewForm((f) => ({ ...f, rating: star }))}
+              size={22}
+            />
           </Form.Group>
           <Form.Control
             as="textarea"

@@ -1,65 +1,53 @@
-const nodemailer=require("nodemailer");
-
+const nodemailer = require("nodemailer");
 
 // Create Transporter
 
-const transporter=nodemailer.createTransport({
+const transporter = nodemailer.createTransport({
+  service: "gmail",
 
-    service:"gmail",
-
-    auth:{
-        user:process.env.EMAIL_USER,
-        pass:process.env.EMAIL_PASS
-    }
-
+  auth: {
+    user: process.env.EMAIL_USER,
+    pass: process.env.EMAIL_PASS,
+  },
 });
-
-
 
 // Common Send Email Function
 
-const sendEmail=async(to,subject,html)=>{
-    try{
+const sendEmail = async (to, subject, html) => {
+  try {
+    await transporter.sendMail({
+      from: `"PureGlow" <${process.env.EMAIL_USER}>`,
 
-        await transporter.sendMail({
+      to,
 
-            from:`"E-Commerce Website" <${process.env.EMAIL_USER}>`,
+      subject,
 
-            to,
+      html,
+    });
 
-            subject,
+    console.log("Email Sent Successfully");
+  } catch (error) {
+    console.log("Email sending failed:", error.message);
 
-            html
-
-        });
-
-
-        console.log("Email Sent Successfully");
-
-
-    }catch(error){
-
-        console.log(error.message);
-
-    }
+    // Re-throw so callers (like forgotPassword) know the email
+    // actually failed instead of silently reporting success.
+    throw error;
+  }
 };
-
-
 
 // ==============================
 // Registration Welcome Email
 // ==============================
 
-const sendWelcomeEmail=async(user)=>{
-
-    const html=`
+const sendWelcomeEmail = async (user) => {
+  const html = `
 
     <h2>Welcome ${user.name} 🎉</h2>
 
     <p>Your account has been created successfully.</p>
 
     <p>
-    Thank you for joining our E-Commerce Website.
+    Thank you for joining PureGlow.
     </p>
 
     <p>
@@ -68,35 +56,27 @@ const sendWelcomeEmail=async(user)=>{
 
     `;
 
+  await sendEmail(
+    user.email,
 
-    await sendEmail(
+    "Welcome To PureGlow",
 
-        user.email,
-
-        "Welcome To E-Commerce Website",
-
-        html
-
-    );
-
+    html,
+  );
 };
-
-
 
 // ==============================
 // Password Reset Email
 // ==============================
 
-const sendPasswordResetEmail=async(user,otp)=>{
+const sendPasswordResetEmail = async (user, otp) => {
+  const html = `
 
-
-    const html=`
-
-    <h2>Password Reset Request</h2>
+    <h2>PureGlow - Password Reset Request</h2>
 
     <p>Hello ${user.name},</p>
 
-    <p>Your password reset OTP is:</p>
+    <p>Your PureGlow password reset OTP is:</p>
 
 
     <h1>${otp}</h1>
@@ -106,36 +86,30 @@ const sendPasswordResetEmail=async(user,otp)=>{
     This OTP is valid for 10 minutes.
     </p>
 
+    <p>
+    If you didn't request this, you can safely ignore this email.
+    </p>
+
     `;
 
+  await sendEmail(
+    user.email,
 
-    await sendEmail(
+    "PureGlow - Password Reset OTP",
 
-        user.email,
-
-        "Password Reset OTP",
-
-        html
-
-    );
-
+    html,
+  );
 };
-
-
 
 // ==============================
 // Order Confirmation Email
 // ==============================
 
-const sendOrderConfirmationEmail=async(user,order)=>{
+const sendOrderConfirmationEmail = async (user, order) => {
+  let productList = "";
 
-
-    let productList="";
-
-
-    order.products.forEach(product=>{
-
-        productList+=`
+  order.products.forEach((product) => {
+    productList += `
 
         <p>
         Product:
@@ -153,14 +127,11 @@ const sendOrderConfirmationEmail=async(user,order)=>{
         </p>
 
         `;
+  });
 
-    });
+  const html = `
 
-
-
-    const html=`
-
-    <h2>Order Confirmed Successfully 🎉</h2>
+    <h2>PureGlow - Order Confirmed Successfully 🎉</h2>
 
 
     <p>
@@ -169,7 +140,7 @@ const sendOrderConfirmationEmail=async(user,order)=>{
 
 
     <p>
-    Your order has been placed successfully.
+    Your order with PureGlow has been placed successfully.
     </p>
 
 
@@ -192,37 +163,29 @@ const sendOrderConfirmationEmail=async(user,order)=>{
 
 
     <p>
-    Thank you for shopping with us.
+    Thank you for shopping with PureGlow.
     </p>
 
     `;
 
+  await sendEmail(
+    user.email,
 
-    await sendEmail(
+    "PureGlow - Order Confirmation",
 
-        user.email,
-
-        "Order Confirmation",
-
-        html
-
-    );
-
+    html,
+  );
 };
-
-
 
 // ==============================
 // Order Status Email
 // ==============================
 
-const sendOrderStatusEmail=async(user,order)=>{
-
-
-    const html=`
+const sendOrderStatusEmail = async (user, order) => {
+  const html = `
 
     <h2>
-    Order Status Updated
+    PureGlow - Order Status Updated
     </h2>
 
 
@@ -249,37 +212,29 @@ const sendOrderStatusEmail=async(user,order)=>{
 
 
     <p>
-    Thank you for shopping with us.
+    Thank you for shopping with PureGlow.
     </p>
 
 
     `;
 
+  await sendEmail(
+    user.email,
 
-    await sendEmail(
+    `PureGlow - Order ${order.orderStatus}`,
 
-        user.email,
-
-        `Order ${order.orderStatus}`,
-
-        html
-
-    );
-
+    html,
+  );
 };
 
+module.exports = {
+  sendEmail,
 
+  sendWelcomeEmail,
 
-module.exports={
+  sendPasswordResetEmail,
 
-    sendEmail,
+  sendOrderConfirmationEmail,
 
-    sendWelcomeEmail,
-
-    sendPasswordResetEmail,
-
-    sendOrderConfirmationEmail,
-
-    sendOrderStatusEmail
-
+  sendOrderStatusEmail,
 };

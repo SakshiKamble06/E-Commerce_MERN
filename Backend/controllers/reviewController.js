@@ -1,5 +1,6 @@
 const Review = require("../models/reviewModel");
 const Product = require("../models/productModel");
+const Order = require("../models/orderModel");
 
 
 
@@ -77,6 +78,34 @@ const createReview = async (req, res) => {
 
 
 
+        // ===============================
+        // Verified Purchase Check
+        // Only customers whose order for this product has been
+        // delivered are allowed to rate/review it.
+        // ===============================
+
+        const hasPurchased = await Order.findOne({
+
+            user_id: req.user.id,
+            orderStatus: "delivered",
+            "products.product_id": productId
+
+        });
+
+
+        if(!hasPurchased){
+
+            return res.status(403).json({
+
+                success:false,
+                message:"You can only review products after your order has been delivered"
+
+            });
+
+        }
+
+
+
 
 
 
@@ -133,6 +162,57 @@ const createReview = async (req, res) => {
 
         });
 
+
+    }
+
+};
+
+
+
+// ================= CAN REVIEW PRODUCT (verified purchase check) =================
+
+
+const canReviewProduct = async (req, res) => {
+
+    try {
+
+        const { productId } = req.params;
+
+
+        const alreadyReviewed = await Review.findOne({
+
+            product: productId,
+            user: req.user.id
+
+        });
+
+
+        const hasPurchased = await Order.findOne({
+
+            user_id: req.user.id,
+            orderStatus: "delivered",
+            "products.product_id": productId
+
+        });
+
+
+        res.status(200).json({
+
+            success: true,
+            purchased: !!hasPurchased,
+            alreadyReviewed: !!alreadyReviewed,
+            canReview: !!hasPurchased && !alreadyReviewed
+
+        });
+
+    } catch (error) {
+
+        res.status(500).json({
+
+            success: false,
+            message: error.message
+
+        });
 
     }
 
@@ -537,6 +617,7 @@ const getRecentReviews = async (req, res) => {
 
 module.exports = {
     createReview,
+    canReviewProduct,
     getProductReviews,
     updateReview,
     deleteReview,

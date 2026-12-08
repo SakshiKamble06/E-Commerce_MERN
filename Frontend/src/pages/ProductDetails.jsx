@@ -1,16 +1,20 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import { toast } from "react-toastify";
 
 import { getProductById, getProductsByCategory } from "../api/productApi";
 import { addToCart } from "../api/cartApi";
-import { getProductReviews } from "../api/reviewApi";
+import { getProductReviews, canReviewProduct, createReview } from "../api/reviewApi";
+import { useApp } from "../context/AppContext";
 
 import ProductCard from "../components/ProductCard";
 import Rating from "../components/Rating";
+import StarRatingInput from "../components/StarRatingInput";
 import Loader from "../components/Loader";
 
 const ProductDetails = () => {
   const { id } = useParams();
+  const { user } = useApp();
 
   const [product, setProduct] = useState(null);
   const [related, setRelated] = useState([]);
@@ -19,9 +23,24 @@ const ProductDetails = () => {
   const [mainImage, setMainImage] = useState("");
   const [loading, setLoading] = useState(true);
 
+  // Review submission (only shown to customers with a delivered order
+  // for this product who haven't already reviewed it)
+  const [reviewEligibility, setReviewEligibility] = useState({
+    purchased: false,
+    alreadyReviewed: false,
+    canReview: false,
+  });
+  const [ratingInput, setRatingInput] = useState(0);
+  const [commentInput, setCommentInput] = useState("");
+  const [submittingReview, setSubmittingReview] = useState(false);
+
   useEffect(() => {
     fetchProduct();
   }, [id]);
+
+  useEffect(() => {
+    fetchReviewEligibility();
+  }, [id, user]);
 
   const fetchProduct = async () => {
     try {
@@ -48,6 +67,69 @@ const ProductDetails = () => {
       console.log(error);
     } finally {
       setLoading(false);
+    }
+  };
+
+  const fetchReviewEligibility = async () => {
+    if (!user) {
+      setReviewEligibility({
+        purchased: false,
+        alreadyReviewed: false,
+        canReview: false,
+      });
+      return;
+    }
+
+    try {
+      const res = await canReviewProduct(id);
+
+      setReviewEligibility({
+        purchased: res.purchased,
+        alreadyReviewed: res.alreadyReviewed,
+        canReview: res.canReview,
+      });
+    } catch (error) {
+      console.log(error);
+    }
+  };
+
+  const handleSubmitReview = async (e) => {
+    e.preventDefault();
+
+    if (ratingInput === 0) {
+      toast.error("Please select a star rating");
+      return;
+    }
+
+    if (!commentInput.trim()) {
+      toast.error("Please write a short comment");
+      return;
+    }
+
+    try {
+      setSubmittingReview(true);
+
+      await createReview({
+        productId: id,
+        rating: ratingInput,
+        comment: commentInput.trim(),
+      });
+
+      toast.success("Review submitted successfully");
+
+      setRatingInput(0);
+      setCommentInput("");
+
+      const reviewRes = await getProductReviews(id);
+      setReviews(reviewRes.data.reviews);
+
+      fetchReviewEligibility();
+    } catch (error) {
+      toast.error(
+        error.response?.data?.message || "Failed to submit review",
+      );
+    } finally {
+      setSubmittingReview(false);
     }
   };
 
@@ -168,6 +250,57 @@ const ProductDetails = () => {
         ) : (
           <p>No reviews available</p>
         )}
+
+        {/* Write a review — only for signed-in customers whose order
+            for this product has been delivered, and who haven't
+            already reviewed it */}
+
+        {user && reviewEligibility.canReview && (
+          <div className="card p-3 mt-4">
+            <h5>Write a Review</h5>
+
+            <form onSubmit={handleSubmitReview}>
+              <div className="mb-3">
+                <StarRatingInput value={ratingInput} onChange={setRatingInput} />
+              </div>
+
+              <div className="mb-3">
+                <textarea
+                  className="form-control"
+                  rows="3"
+                  placeholder="Share your experience with this product..."
+                  value={commentInput}
+                  onChange={(e) => setCommentInput(e.target.value)}
+                />
+              </div>
+
+              <button
+                type="submit"
+                className="btn btn-warning"
+                disabled={submittingReview}
+              >
+                {submittingReview ? "Submitting..." : "Submit Review"}
+              </button>
+            </form>
+          </div>
+        )}
+
+        {user &&
+          reviewEligibility.purchased &&
+          reviewEligibility.alreadyReviewed && (
+            <p className="text-muted mt-3">
+              You've already reviewed this product. Thank you!
+            </p>
+          )}
+
+        {user &&
+          !reviewEligibility.purchased &&
+          !reviewEligibility.alreadyReviewed && (
+            <p className="text-muted mt-3">
+              Only customers who have purchased and received this product
+              can leave a rating and review.
+            </p>
+          )}
       </div>
 
       {/* Related Products */}

@@ -173,9 +173,25 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 .admin-sidebar {
   width: 250px;
-  min-height: 100vh;
   background: linear-gradient(180deg, #3a2230, #5c3346);
   flex-shrink: 0;
+  overflow-y: auto;
+  /* Mobile: full-screen off-canvas drawer above everything, including the navbar */
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+}
+
+@media (min-width: 992px) {
+  .admin-sidebar {
+    /* Desktop: a normal flex item that scrolls with the page and sticks
+       just below the site navbar, instead of a fixed overlay that used to
+       overlap the dashboard content. */
+    position: sticky;
+    top: var(--admin-header-h, 0px);
+    height: calc(100vh - var(--admin-header-h, 0px));
+  }
 }
 .admin-sidebar .nav-link-item {
   color: rgba(255,255,255,.75);

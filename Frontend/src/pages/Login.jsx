@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { toast } from "react-toastify";
-import { Container, Card, Form, Button, Alert } from "react-bootstrap";
+import { Container, Card, Form, Button } from "react-bootstrap";
 import { useApp } from "../context/AppContext.jsx";
 
 const Login = () => {
@@ -66,13 +66,6 @@ const Login = () => {
         </Link>
       </div>
 
-      <Alert variant="light" className="mt-4 border small mb-0">
-        <b>Testing admin or vendor access?</b>
-        <ul className="mb-0 mt-2 ps-3">
-          <li>Admin: sign in with the account printed in your backend console when you ran <code>seedProducts.js</code>.</li>
-          <li>Vendor: register a normal account, then have an admin promote it from Admin Dashboard → Users.</li>
-        </ul>
-      </Alert>
     </Container>
   );
 };

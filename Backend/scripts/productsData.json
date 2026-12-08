@@ -5,9 +5,9 @@
       "product_1.png"
     ],
     "price": {
-      "50ml": 300,
-      "100ml": 500,
-      "200ml": 800
+      "50ml": 149,
+      "100ml": 409,
+      "200ml": 959
     },
     "description": "Nourish your hair with our Argan Hair Oil, rich in vitamins for shiny and healthy locks. This lightweight formula absorbs quickly without leaving a greasy residue.",
     "category": "Hair Care",
@@ -29,9 +29,9 @@
       "product_25.png"
     ],
     "price": {
-      "100ml": 400,
-      "200ml": 700,
-      "400ml": 1000
+      "100ml": 219,
+      "200ml": 779,
+      "400ml": 1329
     },
     "description": "Hydrate your skin with our Coconut Body Oil, providing deep moisture and a tropical scent. It helps improve skin elasticity and leaves you feeling soft all day.",
     "category": "Body Care",
@@ -50,9 +50,9 @@
       "product_3.png"
     ],
     "price": {
-      "30ml": 500,
-      "50ml": 800,
-      "100ml": 1200
+      "30ml": 409,
+      "50ml": 959,
+      "100ml": 1699
     },
     "description": "Balance your skin with our Jojoba Face Oil, ideal for all skin types with natural mimicking properties. It regulates sebum production while providing essential hydration.",
     "category": "Face Care",
@@ -71,9 +71,9 @@
       "product_4.png"
     ],
     "price": {
-      "50ml": 360,
-      "100ml": 600,
-      "200ml": 900
+      "50ml": 149,
+      "100ml": 589,
+      "200ml": 1149
     },
     "description": "Purify your scalp with our Tea Tree Hair Oil, helping to reduce dandruff and promote growth. Its antimicrobial properties keep your scalp healthy and clean.",
     "category": "Hair Care",
@@ -92,9 +92,9 @@
       "product_5.png"
     ],
     "price": {
-      "100ml": 440,
-      "200ml": 760,
-      "400ml": 1100
+      "100ml": 299,
+      "200ml": 889,
+      "400ml": 1519
     },
     "description": "Soften your skin with our Almond Body Oil, enriched with vitamin E for nourishment. This gentle formula is perfect for sensitive skin and improves skin texture.",
     "category": "Body Care",
@@ -113,9 +113,9 @@
       "product_6.png"
     ],
     "price": {
-      "30ml": 560,
-      "50ml": 900,
-      "100ml": 1300
+      "30ml": 519,
+      "50ml": 1149,
+      "100ml": 1889
     },
     "description": "Rejuvenate your complexion with our Rosehip Face Oil, packed with antioxidants for glowing skin. It helps reduce the appearance of fine lines and scars.",
     "category": "Face Care",
@@ -134,9 +134,9 @@
       "product_7.png"
     ],
     "price": {
-      "50ml": 240,
-      "100ml": 400,
-      "200ml": 700
+      "50ml": 149,
+      "100ml": 219,
+      "200ml": 779
     },
     "description": "Strengthen your hair with our Castor Hair Oil, known for promoting thickness and shine. This rich formula helps prevent split ends and breakage.",
     "category": "Hair Care",
@@ -155,9 +155,9 @@
       "product_8.png"
     ],
     "price": {
-      "100ml": 500,
-      "200ml": 800,
-      "400ml": 1200
+      "100ml": 409,
+      "200ml": 959,
+      "400ml": 1699
     },
     "description": "Relax your body with our Lavender Body Oil, offering calming aromatherapy benefits. Perfect for evening use to promote restful sleep and relaxation.",
     "category": "Body Care",
@@ -176,9 +176,9 @@
       "product_9.png"
     ],
     "price": {
-      "30ml": 600,
-      "50ml": 1000,
-      "100ml": 1500
+      "30ml": 589,
+      "50ml": 1329,
+      "100ml": 2259
     },
     "description": "Brighten your skin with our Vitamin C Face Oil, helping to reduce dark spots and even tone. This antioxidant-rich formula protects against environmental damage.",
     "category": "Face Care",
@@ -197,9 +197,9 @@
       "product_10.png"
     ],
     "price": {
-      "50ml": 800,
-      "100ml": 1200,
-      "200ml": 1700
+      "50ml": 959,
+      "100ml": 1699,
+      "200ml": 2629
     },
     "description": "Invigorate your senses with our Citrus Burst Perfume, featuring fresh lemon and orange notes. This energizing fragrance lasts throughout the day.",
     "category": "Body Care",
@@ -218,9 +218,9 @@
       "product_11.png"
     ],
     "price": {
-      "50ml": 900,
-      "100ml": 1300,
-      "200ml": 1800
+      "50ml": 1149,
+      "100ml": 1889,
+      "200ml": 2809
     },
     "description": "Embrace elegance with our Floral Dream Perfume, blending rose and jasmine essences. A timeless fragrance that's perfect for special occasions.",
     "category": "Body Care",
@@ -239,9 +239,9 @@
       "product_12.png"
     ],
     "price": {
-      "50ml": 700,
-      "100ml": 1100,
-      "200ml": 1600
+      "50ml": 779,
+      "100ml": 1519,
+      "200ml": 2439
     },
     "description": "Discover depth with our Woody Spice Perfume, combining sandalwood and cinnamon. This warm, earthy scent is perfect for evening wear.",
     "category": "Body Care",
@@ -260,9 +260,9 @@
       "product_13.png"
     ],
     "price": {
-      "50ml": 840,
-      "100ml": 1240,
-      "200ml": 1760
+      "50ml": 1039,
+      "100ml": 1779,
+      "200ml": 2739
     },
     "description": "Feel refreshed with our Ocean Breeze Perfume, evoking sea salt and aquatic notes. This crisp, clean fragrance is ideal for everyday wear.",
     "category": "Body Care",
@@ -281,9 +281,9 @@
       "product_14.png"
     ],
     "price": {
-      "50ml": 760,
-      "100ml": 1160,
-      "200ml": 1640
+      "50ml": 889,
+      "100ml": 1629,
+      "200ml": 2519
     },
     "description": "Indulge in sweetness with our Vanilla Musk Perfume, a warm and inviting fragrance. This comforting scent is perfect for cozy evenings.",
     "category": "Body Care",
@@ -302,9 +302,9 @@
       "product_15.png"
     ],
     "price": {
-      "50ml": 880,
-      "100ml": 1280,
-      "200ml": 1780
+      "50ml": 1109,
+      "100ml": 1849,
+      "200ml": 2779
     },
     "description": "Ignite passion with our Spicy Amber Perfume, featuring rich amber and spicy notes for a captivating scent. This bold fragrance makes a statement.",
     "category": "Body Care",
@@ -323,9 +323,9 @@
       "product_16.png"
     ],
     "price": {
-      "50ml": 720,
-      "100ml": 1120,
-      "200ml": 1620
+      "50ml": 819,
+      "100ml": 1559,
+      "200ml": 2479
     },
     "description": "Awaken your day with our Fresh Mint Perfume, blending mint and green tea. This revitalizing scent provides an energizing start to your morning.",
     "category": "Body Care",
@@ -344,9 +344,9 @@
       "product_17.png"
     ],
     "price": {
-      "50ml": 960,
-      "100ml": 1400,
-      "200ml": 1900
+      "50ml": 1259,
+      "100ml": 2069,
+      "200ml": 2999
     },
     "description": "Experience luxury with our Exotic Oud Perfume, rich in oud wood and incense. This opulent fragrance is perfect for making a lasting impression.",
     "category": "Body Care",
@@ -365,9 +365,9 @@
       "product_18.png"
     ],
     "price": {
-      "50ml": 780,
-      "100ml": 1180,
-      "200ml": 1680
+      "50ml": 929,
+      "100ml": 1669,
+      "200ml": 2589
     },
     "description": "Delight in fruitiness with our Berry Bliss Perfume, mixing berries and floral hints. This playful fragrance is perfect for daytime adventures.",
     "category": "Body Care",
@@ -386,9 +386,9 @@
       "product_19.png"
     ],
     "price": {
-      "30ml": 500,
-      "50ml": 800,
-      "100ml": 1200
+      "30ml": 409,
+      "50ml": 959,
+      "100ml": 1699
     },
     "description": "Hydrate deeply with our Hyaluronic Acid Serum, locking in moisture for plump skin. This lightweight formula works for all skin types.",
     "category": "Face Care",
@@ -407,9 +407,9 @@
       "product_20.png"
     ],
     "price": {
-      "30ml": 560,
-      "50ml": 900,
-      "100ml": 1300
+      "30ml": 519,
+      "50ml": 1149,
+      "100ml": 1889
     },
     "description": "Illuminate your complexion with our Vitamin C Brightening Serum, reducing dark spots. This powerful antioxidant helps revive dull skin.",
     "category": "Face Care",
@@ -428,9 +428,9 @@
       "product_21.png"
     ],
     "price": {
-      "30ml": 600,
-      "50ml": 1000,
-      "100ml": 1400
+      "30ml": 589,
+      "50ml": 1329,
+      "100ml": 2069
     },
     "description": "Smooth wrinkles with our Retinol Anti-Aging Serum, promoting youthful skin. This advanced formula boosts collagen production overnight.",
     "category": "Face Care",
@@ -449,9 +449,9 @@
       "product_22.png"
     ],
     "price": {
-      "30ml": 440,
-      "50ml": 700,
-      "100ml": 1100
+      "30ml": 299,
+      "50ml": 779,
+      "100ml": 1519
     },
     "description": "Control oil with our Niacinamide Balancing Serum, refining pores and texture. This multitasking serum helps calm inflammation and redness.",
     "category": "Face Care",
@@ -470,9 +470,9 @@
       "product_23.png"
     ],
     "price": {
-      "30ml": 640,
-      "50ml": 1040,
-      "100ml": 1500
+      "30ml": 669,
+      "50ml": 1409,
+      "100ml": 2259
     },
     "description": "Firm and lift with our Peptide Firming Serum, boosting collagen production. This targeted treatment helps restore skin's elasticity.",
     "category": "Face Care",
@@ -491,9 +491,9 @@
       "product_24.png"
     ],
     "price": {
-      "200ml": 300,
-      "400ml": 500,
-      "750ml": 800
+      "200ml": 149,
+      "400ml": 409,
+      "750ml": 959
     },
     "description": "Boost volume with our Volumizing Shampoo, adding body to fine hair. This formula gently cleanses while providing lift at the roots.",
     "category": "Hair Care",
@@ -512,9 +512,9 @@
       "product_25.png"
     ],
     "price": {
-      "200ml": 360,
-      "400ml": 600,
-      "750ml": 900
+      "200ml": 149,
+      "400ml": 589,
+      "750ml": 1149
     },
     "description": "Hydrate dry hair with our Moisturizing Shampoo, infused with natural oils. This nourishing formula helps restore moisture to parched strands.",
     "category": "Hair Care",
@@ -533,9 +533,9 @@
       "product_26.png"
     ],
     "price": {
-      "200ml": 400,
-      "400ml": 700,
-      "750ml": 1000
+      "200ml": 219,
+      "400ml": 779,
+      "750ml": 1329
     },
     "description": "Deep clean with our Clarifying Shampoo, removing buildup for fresh hair. This weekly treatment revitalizes your scalp and hair.",
     "category": "Hair Care",
@@ -554,9 +554,9 @@
       "product_27.png"
     ],
     "price": {
-      "200ml": 320,
-      "400ml": 560,
-      "750ml": 840
+      "200ml": 149,
+      "400ml": 519,
+      "750ml": 1039
     },
     "description": "Combat flakes with our Anti-Dandruff Shampoo, soothing the scalp. This medicated formula helps control itching and flaking.",
     "category": "Hair Care",
@@ -575,9 +575,9 @@
       "product_28.png"
     ],
     "price": {
-      "200ml": 380,
-      "400ml": 640,
-      "750ml": 960
+      "200ml": 189,
+      "400ml": 669,
+      "750ml": 1259
     },
     "description": "Preserve color with our Color-Protect Shampoo, for vibrant dyed hair. This sulfate-free formula helps extend the life of your color treatment.",
     "category": "Hair Care",
@@ -596,9 +596,9 @@
       "product_29.png"
     ],
     "price": {
-      "150ml": 240,
-      "250ml": 400,
-      "500ml": 700
+      "150ml": 149,
+      "250ml": 219,
+      "500ml": 779
     },
     "description": "Refresh instantly with our Fresh Citrus Body Spray, light and zesty. This invigorating mist is perfect for a quick pick-me-up throughout the day.",
     "category": "Body Care",
@@ -617,9 +617,9 @@
       "product_30.png"
     ],
     "price": {
-      "150ml": 280,
-      "250ml": 440,
-      "500ml": 760
+      "150ml": 149,
+      "250ml": 299,
+      "500ml": 889
     },
     "description": "Energize with our Cool Mint Body Spray, providing a cooling sensation. This refreshing formula awakens your senses and revitalizes your skin.",
     "category": "Body Care",
@@ -638,9 +638,9 @@
       "product_31.png"
     ],
     "price": {
-      "150ml": 260,
-      "250ml": 420,
-      "500ml": 720
+      "150ml": 149,
+      "250ml": 259,
+      "500ml": 819
     },
     "description": "Sweeten your day with our Vanilla Dream Body Spray, warm and comforting. This cozy fragrance wraps you in a soothing vanilla embrace.",
     "category": "Body Care",
@@ -659,9 +659,9 @@
       "product_32.png"
     ],
     "price": {
-      "150ml": 300,
-      "250ml": 500,
-      "500ml": 800
+      "150ml": 149,
+      "250ml": 409,
+      "500ml": 959
     },
     "description": "Evoke the sea with our Ocean Wave Body Spray, fresh and aquatic. This breezy scent transports you to a coastal paradise with every spritz.",
     "category": "Body Care",
@@ -680,9 +680,9 @@
       "product_33.png"
     ],
     "price": {
-      "150ml": 220,
-      "250ml": 360,
-      "500ml": 640
+      "150ml": 149,
+      "250ml": 149,
+      "500ml": 669
     },
     "description": "Burst with fruitiness using our Berry Fresh Body Spray, lively and sweet. This playful fragrance combines mixed berries for a delightful experience.",
     "category": "Body Care",
@@ -701,9 +701,9 @@
       "product_34.png"
     ],
     "price": {
-      "100ml": 300,
-      "200ml": 500,
-      "400ml": 800
+      "100ml": 149,
+      "200ml": 409,
+      "400ml": 959
     },
     "description": "Cleanse softly with our Gentle Foaming Cleanser, suitable for sensitive skin. This pH-balanced formula removes impurities without stripping natural oils.",
     "category": "Face Care",
@@ -722,9 +722,9 @@
       "product_35.png"
     ],
     "price": {
-      "100ml": 360,
-      "200ml": 600,
-      "400ml": 900
+      "100ml": 149,
+      "200ml": 589,
+      "400ml": 1149
     },
     "description": "Mattify with our Oil-Control Cleanser, reducing excess sebum. This deep-cleansing formula helps minimize shine throughout the day.",
     "category": "Face Care",
@@ -743,9 +743,9 @@
       "product_36.png"
     ],
     "price": {
-      "100ml": 400,
-      "200ml": 700,
-      "400ml": 1000
+      "100ml": 219,
+      "200ml": 779,
+      "400ml": 1329
     },
     "description": "Moisturize while cleaning with our Hydrating Milk Cleanser, creamy and nourishing. This gentle formula is perfect for dry or dehydrated skin types.",
     "category": "Face Care",
@@ -764,9 +764,9 @@
       "product_37.png"
     ],
     "price": {
-      "100ml": 440,
-      "200ml": 760,
-      "400ml": 1100
+      "100ml": 299,
+      "200ml": 889,
+      "400ml": 1519
     },
     "description": "Renew skin with our Exfoliating Gel Cleanser, gently removing dead cells. This daily formula reveals brighter, smoother skin without irritation.",
     "category": "Face Care",
@@ -785,9 +785,9 @@
       "product_38.png"
     ],
     "price": {
-      "100ml": 320,
-      "200ml": 560,
-      "400ml": 840
+      "100ml": 149,
+      "200ml": 519,
+      "400ml": 1039
     },
     "description": "Remove makeup easily with our Micellar Water Cleanser, no-rinse formula. This multitasking water cleanses, tones, and refreshes in one step.",
     "category": "Face Care",
@@ -806,9 +806,9 @@
       "product_39.png"
     ],
     "price": {
-      "250ml": 200,
-      "500ml": 360,
-      "1000ml": 600
+      "250ml": 149,
+      "500ml": 149,
+      "1000ml": 589
     },
     "description": "Protect with our Antibacterial Hand Wash, killing germs while being gentle. This effective formula eliminates 99.9% of bacteria without drying hands.",
     "category": "Body Care",
@@ -827,9 +827,9 @@
       "product_40.png"
     ],
     "price": {
-      "250ml": 240,
-      "500ml": 400,
-      "1000ml": 700
+      "250ml": 149,
+      "500ml": 219,
+      "1000ml": 779
     },
     "description": "Hydrate hands with our Moisturizing Hand Wash, infused with aloe vera. This nourishing formula cleanses while maintaining your skin's natural moisture barrier.",
     "category": "Body Care",
@@ -848,9 +848,9 @@
       "product_41.png"
     ],
     "price": {
-      "250ml": 220,
-      "500ml": 380,
-      "1000ml": 640
+      "250ml": 149,
+      "500ml": 189,
+      "1000ml": 669
     },
     "description": "Refresh with our Citrus Scented Hand Wash, zesty and invigorating. This uplifting formula leaves hands clean and smelling like fresh citrus fruits.",
     "category": "Body Care",
@@ -869,9 +869,9 @@
       "product_42.png"
     ],
     "price": {
-      "250ml": 260,
-      "500ml": 440,
-      "1000ml": 760
+      "250ml": 149,
+      "500ml": 299,
+      "1000ml": 889
     },
     "description": "Soothe with our Lavender Calming Hand Wash, relaxing and mild. This gentle formula features lavender essential oil for a calming handwashing experience.",
     "category": "Body Care",
@@ -890,9 +890,9 @@
       "product_43.png"
     ],
     "price": {
-      "250ml": 280,
-      "500ml": 480,
-      "1000ml": 800
+      "250ml": 149,
+      "500ml": 369,
+      "1000ml": 959
     },
     "description": "Purify with our Tea Tree Purifying Hand Wash, natural and effective. This formula uses tea tree oil's natural antiseptic properties for thorough cleansing.",
     "category": "Body Care",
@@ -911,8 +911,8 @@
       "product_44.png"
     ],
     "price": {
-      "3g": 300,
-      "5g": 500
+      "3g": 149,
+      "5g": 409
     },
     "description": "Achieve bold lips with our Matte Red Lipstick, long-lasting and velvety. This highly pigmented formula provides full coverage with a comfortable wear.",
     "category": "Face Care",
@@ -930,8 +930,8 @@
       "product_45.png"
     ],
     "price": {
-      "4g": 200,
-      "8g": 360
+      "4g": 149,
+      "8g": 149
     },
     "description": "Moisturize with our Hydrating Lip Balm, enriched with shea butter for soft lips. This nourishing formula provides instant relief for dry, chapped lips.",
     "category": "Face Care",
@@ -949,8 +949,8 @@
       "product_46.png"
     ],
     "price": {
-      "5ml": 240,
-      "10ml": 400
+      "5ml": 149,
+      "10ml": 219
     },
     "description": "Shine bright with our Glossy Pink Lip Gloss, non-sticky and plumping. This formula gives you a high-shine finish with a subtle hint of color.",
     "category": "Face Care",
@@ -968,8 +968,8 @@
       "product_47.png"
     ],
     "price": {
-      "10ml": 360,
-      "20ml": 600
+      "10ml": 149,
+      "20ml": 589
     },
     "description": "Repair and nourish with our Vitamin E Lip Serum, for smoother lips. This intensive treatment helps restore softness and suppleness to your lips.",
     "category": "Face Care",
@@ -987,8 +987,8 @@
       "product_48.png"
     ],
     "price": {
-      "3g": 280,
-      "5g": 480
+      "3g": 149,
+      "5g": 369
     },
     "description": "Go natural with our Nude Matte Lipstick, perfect for everyday wear. This versatile shade complements all skin tones with a sophisticated matte finish.",
     "category": "Face Care",
@@ -1006,9 +1006,9 @@
       "product_49.png"
     ],
     "price": {
-      "200ml": 300,
-      "400ml": 500,
-      "750ml": 800
+      "200ml": 149,
+      "400ml": 409,
+      "750ml": 959
     },
     "description": "Soothe skin with our Aloe Vera Body Lotion, cooling and hydrating. This lightweight formula absorbs quickly to provide instant relief for dry skin.",
     "category": "Body Care",
@@ -1027,9 +1027,9 @@
       "product_50.png"
     ],
     "price": {
-      "100ml": 240,
-      "200ml": 400,
-      "400ml": 700
+      "100ml": 149,
+      "200ml": 219,
+      "400ml": 779
     },
     "description": "Nourish hands with our Shea Butter Hand Lotion, rich and creamy. This intensive formula provides long-lasting moisture for overworked hands.",
     "category": "Body Care",
@@ -1048,9 +1048,9 @@
       "product_51.png"
     ],
     "price": {
-      "200ml": 360,
-      "400ml": 600,
-      "750ml": 900
+      "200ml": 149,
+      "400ml": 589,
+      "750ml": 1149
     },
     "description": "Hydrate deeply with our Coconut Moisturizing Lotion, tropical and light. Hydrate deeply with our Coconut Moisturizing Lotion, tropical and light.",
     "category": "Body Care",
@@ -1069,9 +1069,9 @@
       "product_52.png"
     ],
     "price": {
-      "100ml": 280,
-      "200ml": 440,
-      "400ml": 760
+      "100ml": 149,
+      "200ml": 299,
+      "400ml": 889
     },
     "description": "Calm your skin with our Lavender Relaxing Lotion, aromatic and soothing. Calm your skin with our Lavender Relaxing Lotion, aromatic and soothing.",
     "category": "Body Care",
@@ -1090,9 +1090,9 @@
       "product_53.png"
     ],
     "price": {
-      "200ml": 400,
-      "400ml": 700,
-      "750ml": 1000
+      "200ml": 219,
+      "400ml": 779,
+      "750ml": 1329
     },
     "description": "Protect and repair with our Vitamin E Enriched Lotion, antioxidant-rich. Protect and repair with our Vitamin E Enriched Lotion, antioxidant-rich.",
     "category": "Body Care",
@@ -1111,9 +1111,9 @@
       "product_54.png"
     ],
     "price": {
-      "100ml": 320,
-      "200ml": 560,
-      "400ml": 840
+      "100ml": 149,
+      "200ml": 519,
+      "400ml": 1039
     },
     "description": "Gentle care with our Unscented Sensitive Lotion, for delicate skin. Gentle care with our Unscented Sensitive Lotion, for delicate skin.",
     "category": "Body Care",

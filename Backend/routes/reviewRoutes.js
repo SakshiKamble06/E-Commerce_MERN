@@ -7,6 +7,7 @@ const router = express.Router();
 const {
 
     createReview,
+    canReviewProduct,
     getProductReviews,
     updateReview,
     deleteReview,
@@ -50,6 +51,18 @@ router.get(
 );
 
 // ================= USER ROUTES =================
+// Can User Review (verified purchase check)
+
+router.get(
+
+    "/canReview/:productId",
+
+    authMiddleware,
+
+    canReviewProduct
+
+);
+
 // Create Review
 
 router.post(

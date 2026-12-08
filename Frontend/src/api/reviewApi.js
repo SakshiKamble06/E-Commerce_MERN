@@ -1,6 +1,19 @@
 import axiosInstance from "./axiosInstance";
 
 
+// ================= CAN REVIEW PRODUCT =================
+
+export const canReviewProduct = async (productId) => {
+
+  const response = await axiosInstance.get(
+    `/review/canReview/${productId}`
+  );
+
+  return response.data;
+};
+
+
+
 // ================= CREATE REVIEW =================
 
 export const createReview = async (reviewData) => {
